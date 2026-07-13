@@ -1,10 +1,8 @@
 ## Hi, I'm Aishwarya 👋✨
 
 - 🎓 I'm currently pursuing B.Tech in Artificial Intelligence & Data Science.
-- 💻 I'm passionate about Full Stack Web Development, Machine Learning, and Deep Learning.
-- 🌱 I'm currently learning React.js, Node.js, Advanced Java, and Data Structures & Algorithms.
-- 🤝 I'm looking to collaborate on AI, Machine Learning, Deep Learning, and Full Stack Development projects.
-- 💡 Ask me about HTML, CSS, JavaScript, PHP, MySQL, Python, Machine Learning, and Deep Learning.
+- 💻 I'm passionate about Full Stack Web Development.
+- 🌱 I'm currently learning Advanced Java, and Data Structures & Algorithms.
 - 🚀 I enjoy building real-world applications that solve practical problems.
 - ⚡ Fun fact: I love turning innovative ideas into impactful projects and continuously exploring new technologies.
 
